@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Globie · Your photos already know where you've been</title>
+<meta name="description" content="Globie scans your camera roll on your iPhone and turns it into your travel map: every country, trip and city, plus a globe video to share.">
+<link rel="icon" href="globie-icon.png">
+<style>
+  :root { --grape:#6A3DF0; --edge:#3A1A9E; --lilac:#B9A5FF; --lav:#F1ECFF; --paper:#FBFAFF; --line:#ECE6FF; --ink:#1C1433; --soft:#4A4060; --sun:#FFC93C; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font: 18px/1.55 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  a { color: var(--grape); }
+  .wrap { max-width:880px; margin:0 auto; padding:0 20px; }
+  header { display:flex; align-items:center; justify-content:space-between; padding:20px 0; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:900; font-size:24px; color:var(--ink); text-decoration:none; }
+  .brand img { width:44px; height:44px; border-radius:11px; }
+  .hero { text-align:center; padding:40px 0 30px; }
+  .hero img { width:150px; height:150px; border-radius:34px; box-shadow:0 10px 0 var(--edge); }
+  h1 { font-size: clamp(36px, 7vw, 60px); line-height:1.05; margin:28px 0 12px; font-weight:900; }
+  .sub { color:var(--soft); font-size:20px; max-width:560px; margin:0 auto 26px; }
+  .cta { display:inline-block; background:var(--grape); color:#fff; font-weight:900; text-decoration:none; padding:16px 28px; border-radius:999px; box-shadow:0 5px 0 var(--edge); }
+  .note { color:var(--soft); font-size:14px; margin-top:12px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:16px; padding:30px 0 50px; }
+  .card { background:#fff; border:2px solid var(--line); border-radius:22px; padding:20px; box-shadow:0 3px 0 var(--line); }
+  .card b { display:block; font-size:20px; margin:6px 0 4px; }
+  .card span { font-size:30px; }
+  .card p { margin:0; color:var(--soft); font-size:16px; }
+  footer { border-top:2px solid var(--line); padding:24px 0 40px; color:var(--soft); font-size:14px; }
+  footer a { margin-right:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./"><img src="globie-icon.png" alt="" width="44" height="44">Globie</a>
+    <span>by <a href="https://boplo.app/">Boplo</a></span>
+  </header>
+
+  <section class="hero">
+    <img src="globie-icon.png" alt="Globie, a smiling purple globe" width="150" height="150">
+    <h1>Your photos already know where you've been.</h1>
+    <p class="sub">Globie scans your camera roll and reveals every country, trip and city you've ever photographed. Right on your iPhone.</p>
+    <a class="cta" href="#">Coming soon to the App Store</a>
+    <p class="note">Your photos never leave your phone.</p>
+  </section>
+
+  <section class="grid" aria-label="Features">
+    <div class="card"><span>🌍</span><b>The big reveal</b><p>Hold to scan and find out how many countries you've really been to.</p></div>
+    <div class="card"><span>🧳</span><b>Every trip, found</b><p>Trips detected automatically, with albums and route maps.</p></div>
+    <div class="card"><span>🎬</span><b>Globe video</b><p>A spinning globe of your travels, ready for TikTok and Reels.</p></div>
+    <div class="card"><span>🏆</span><b>Flags, badges &amp; friends</b><p>Collect flags, unlock badges and see who's been further.</p></div>
+  </section>
+
+  <footer>
+    <p>© 2026 BOPLO STUDIOS LLC · Globie is a Boplo app.</p>
+    <p><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="mailto:support@boplo.app">support@boplo.app</a></p>
+  </footer>
+</div>
+</body>
+</html>

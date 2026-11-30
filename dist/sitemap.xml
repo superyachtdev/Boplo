@@ -11,4 +11,7 @@
   <url><loc>https://boplo.app/privacy</loc><lastmod>2026-10-29</lastmod><priority>0.2</priority></url>
   <url><loc>https://boplo.app/refunds</loc><lastmod>2026-10-24</lastmod><priority>0.2</priority></url>
   <url><loc>https://boplo.app/tools/metar-decoder</loc><lastmod>2026-11-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://boplo.app/globie/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://boplo.app/globie/terms</loc><lastmod>2026-11-30</lastmod><priority>0.2</priority></url>
+  <url><loc>https://boplo.app/globie/privacy</loc><lastmod>2026-11-30</lastmod><priority>0.2</priority></url>
 </urlset>
